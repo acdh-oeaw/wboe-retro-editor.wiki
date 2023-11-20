@@ -8,4 +8,4 @@ Aktuelle Version: v0.0.2
 **Alte Versionen**
 * Windows v0.0.1: ...
 
-Unter **Windows** kann passieren das Windows Smartscan einen Virus oder Trojaner vermutet der nicht vorhanden ist. Um das Redaktionstool trotzdem zu installieren auf "Weitere Informationen" klicken und dann auf "Trotzdem ausführen".
+Unter **Windows** kann passieren das Windows Smartscan einen Virus oder Trojaner vermutet der nicht vorhanden ist. Um den WBÖ Retro Editor trotzdem zu installieren auf "Weitere Informationen" klicken und dann auf "Trotzdem ausführen".
